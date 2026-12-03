@@ -583,6 +583,7 @@ footer {
   letter-spacing: 3px;
   color: #545B4C;
   margin: 0 0 16px;
+  text-align: center;
 }
 
 .history-intro h2 {
@@ -591,11 +592,12 @@ footer {
   font-weight: 400;
   color: #444B3C;
   margin: 0 0 32px;
+  text-align: center;
 }
 
 .history-intro p {
   font-size: 20px;
-  max-width: 720px;
+  max-width: none;
   margin: 0 0 24px;
 }
 
@@ -617,9 +619,11 @@ footer {
   font-weight: 700;
   letter-spacing: 3px;
   margin: 0 0 16px;
+  text-align: center;
 }
 
 .timeline h2 {
+  text-align: center;
   font-family: Impact, sans-serif;
   font-size: 64px;
   font-weight: 400;
@@ -828,6 +832,7 @@ footer {
     .history-intro .eyebrow {
       font-size: 13px;
       letter-spacing: 2px;
+      text-align: center;
     }
 
     .history-intro h2 {
@@ -846,6 +851,7 @@ footer {
     .timeline .eyebrow {
       font-size: 13px;
       letter-spacing: 2px;
+      text-align: center;
     }
 
     .timeline h2 {
@@ -872,7 +878,6 @@ footer {
     .event-body p {
       font-size: 16px;
     }
-
 
 }
 
