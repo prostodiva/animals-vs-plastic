@@ -661,6 +661,60 @@ footer {
   max-width: 640px;
 }
 
+.hope {
+  background-color: #F8F8F6;
+}
+
+.hope-content {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 80px 24px;
+  color: #333;
+  font-family: Roboto, sans-serif;
+  line-height: 1.6;
+}
+
+.hope .eyebrow {
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  color: #545B4C;
+  text-align: center;
+  max-width: none;
+  margin: 0 0 16px;
+}
+
+.hope h2 {
+  font-family: Impact, sans-serif;
+  font-size: 64px;
+  font-weight: 400;
+  color: #444B3C;
+  text-align: center;
+  margin: 0 0 32px;
+}
+
+.hope p {
+  font-size: 20px;
+  max-width: 720px;
+  margin: 0 0 24px;
+}
+
+.hope-quote {
+  border-left: 4px solid #BA9DA0;
+  padding-left: 24px;
+  margin: 36px 0;
+  font-size: 26px;
+  line-height: 1.4;
+  color: #444B3C;
+  max-width: 720px;
+}
+
+.hope a {
+  color: #444B3C;
+  font-weight: 600;
+}
+
+
 
 @media (max-width: 768px) {
     header {
@@ -878,6 +932,31 @@ footer {
     .event-body p {
       font-size: 16px;
     }
+
+    .hope-content {
+      padding: 56px 20px;
+    }
+
+    .hope .eyebrow {
+      font-size: 13px;
+      letter-spacing: 2px;
+    }
+
+    .hope h2 {
+      font-size: 40px;
+      margin-bottom: 24px;
+    }
+
+    .hope p {
+      font-size: 17px;
+    }
+
+    .hope-quote {
+      font-size: 21px;
+      padding-left: 16px;
+      margin: 28px 0;
+    }
+
 
 }
 
