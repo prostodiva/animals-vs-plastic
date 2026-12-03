@@ -11,13 +11,36 @@ const pledgeBtn = document.querySelector('.pledge-btn');
 const pledgeCount = document.getElementById('pledge-count');
 
 if (pledgeBtn && pledgeCount) {
-    let count = Number(pledgeCount.textContent.replace(/,/g, ''));
+  let count = Number(localStorage.getItem('pledgeCount')) ||
+    Number(pledgeCount.textContent.replace(/,/g, ''));
+  pledgeCount.textContent = count.toLocaleString('en-US');
+  if (localStorage.getItem('pledged')) pledgeBtn.disabled = true;
 
-    pledgeBtn.addEventListener('click', () => {
-        count++;
-        pledgeCount.textContent = count.toLocaleString('en-US');
-        pledgeBtn.disabled = true;
-    });
+  pledgeBtn.addEventListener('click', () => {
+    count++;
+    pledgeCount.textContent = count.toLocaleString('en-US');
+    localStorage.setItem('pledgeCount', count);
+    localStorage.setItem('pledged', 'yes');
+    pledgeBtn.disabled = true;
+  });
+}
+
+// Footer email form
+const footerForm = document.getElementById('footer-form');
+const footerEmail = document.getElementById('footer-email');
+const footerMsg = document.getElementById('footer-msg');
+
+if (footerForm && footerEmail && footerMsg) {
+  footerForm.addEventListener('submit', (event) => {
+    event.preventDefault();
+    const email = footerEmail.value.trim();
+    if (!email || !footerEmail.checkValidity()) {
+      footerMsg.textContent = 'Please enter a valid email address.';
+      return;
+    }
+    footerMsg.textContent = 'Thanks — you are on the list!';
+    footerForm.reset();
+  });
 }
 
 // Accordion (FAQ page)
