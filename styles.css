@@ -564,6 +564,99 @@ footer {
     max-width: 700px;
 }
 
+.history-intro {
+  background-color: #F8F8F6;
+}
+
+.history-content {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 80px 24px;
+  color: #333;
+  font-family: Roboto, sans-serif;
+  line-height: 1.6;
+}
+
+.history-intro .eyebrow {
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  color: #545B4C;
+  margin: 0 0 16px;
+}
+
+.history-intro h2 {
+  font-family: Impact, sans-serif;
+  font-size: 64px;
+  font-weight: 400;
+  color: #444B3C;
+  margin: 0 0 32px;
+}
+
+.history-intro p {
+  font-size: 20px;
+  max-width: 720px;
+  margin: 0 0 24px;
+}
+
+.timeline {
+  background-color: #7EB081;
+}
+
+.timeline-content {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 80px 24px;
+  color: #F8F8F6;
+  font-family: Roboto, sans-serif;
+  line-height: 1.5;
+}
+
+.timeline .eyebrow {
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin: 0 0 16px;
+}
+
+.timeline h2 {
+  font-family: Impact, sans-serif;
+  font-size: 64px;
+  font-weight: 400;
+  margin: 0 0 48px;
+}
+
+.events {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.event {
+  display: flex;
+  gap: 40px;
+  padding: 28px 0;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.2);
+}
+
+.event-year {
+  font-family: Impact, sans-serif;
+  font-size: 48px;
+  flex: 0 0 150px;
+}
+
+.event-body h3 {
+  font-size: 24px;
+  font-weight: 600;
+  margin: 6px 0 8px;
+}
+
+.event-body p {
+  font-size: 18px;
+  margin: 0;
+  max-width: 640px;
+}
+
 
 @media (max-width: 768px) {
     header {
@@ -727,6 +820,60 @@ footer {
     .answer {
         font-size: 16px;
     }
+
+    .history-content {
+      padding: 56px 20px;
+    }
+
+    .history-intro .eyebrow {
+      font-size: 13px;
+      letter-spacing: 2px;
+    }
+
+    .history-intro h2 {
+      font-size: 40px;
+      margin-bottom: 24px;
+    }
+
+    .history-intro p {
+      font-size: 17px;
+    }
+
+    .timeline-content {
+      padding: 56px 20px;
+    }
+
+    .timeline .eyebrow {
+      font-size: 13px;
+      letter-spacing: 2px;
+    }
+
+    .timeline h2 {
+      font-size: 40px;
+      margin-bottom: 32px;
+    }
+
+    .event {
+      flex-direction: column;
+      gap: 6px;
+      padding: 22px 0;
+    }
+
+    .event-year {
+      font-size: 32px;
+      flex: none;
+    }
+
+    .event-body h3 {
+      font-size: 20px;
+      margin: 0 0 6px;
+    }
+
+    .event-body p {
+      font-size: 16px;
+    }
+
+
 }
 
 @media (prefers-reduced-motion: reduce) {
