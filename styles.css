@@ -714,7 +714,70 @@ footer {
   font-weight: 600;
 }
 
+.copyrights {
+  background-color: #F8F8F6;
+}
 
+.copyrights-content {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 80px 24px;
+  color: #333;
+  font-family: Roboto, sans-serif;
+  line-height: 1.6;
+}
+
+.copyrights .eyebrow {
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  color: #545B4C;
+  text-align: center;
+  max-width: none;
+  margin: 0 0 16px;
+}
+
+.copyrights h2 {
+  font-family: Impact, sans-serif;
+  font-size: 56px;
+  font-weight: 400;
+  color: #444B3C;
+  text-align: center;
+  margin: 0 0 32px;
+}
+
+.copyrights p {
+  font-size: 20px;
+  max-width: 720px;
+  margin: 0 0 24px;
+}
+
+.copyrights h3 {
+  font-size: 28px;
+  font-weight: 600;
+  color: #444B3C;
+  margin: 48px 0 16px;
+}
+
+.credits,
+.sources {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  max-width: 720px;
+}
+
+.credits li,
+.sources li {
+  font-size: 18px;
+  padding: 12px 0;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.2);
+}
+
+.copyrights a {
+  color: #444B3C;
+  font-weight: 600;
+}
 
 @media (max-width: 768px) {
     header {
@@ -957,6 +1020,34 @@ footer {
       margin: 28px 0;
     }
 
+    .copyrights-content {
+      padding: 56px 20px;
+    }
+
+    .copyrights .eyebrow {
+      font-size: 13px;
+      letter-spacing: 2px;
+    }
+
+    .copyrights h2 {
+      font-size: 36px;
+      margin-bottom: 24px;
+    }
+
+    .copyrights p {
+      font-size: 17px;
+    }
+
+    .copyrights h3 {
+      font-size: 22px;
+      margin: 36px 0 12px;
+    }
+
+    .credits li,
+    .sources li {
+      font-size: 16px;
+      padding: 10px 0;
+    }
 
 }
 
