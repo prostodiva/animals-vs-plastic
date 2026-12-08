@@ -779,6 +779,71 @@ footer {
   font-weight: 600;
 }
 
+.contract-addendum {
+  background-color: #F8F8F6;
+}
+
+.contract-content {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 80px 24px;
+  color: #333;
+  font-family: Roboto, sans-serif;
+  line-height: 1.6;
+}
+
+.contract-addendum .eyebrow {
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  color: #545B4C;
+  text-align: center;
+  max-width: none;
+  margin: 0 0 16px;
+}
+
+.contract-addendum h2 {
+  font-family: Impact, sans-serif;
+  font-size: 56px;
+  font-weight: 400;
+  color: #444B3C;
+  text-align: center;
+  margin: 0 0 32px;
+}
+
+.contract-note {
+  max-width: 720px;
+  margin: 0 auto 56px;
+  padding: 18px 22px;
+  border-left: 4px solid #BA9DA0;
+  background-color: rgba(186, 157, 160, 0.15);
+  font-size: 18px;
+}
+
+.contract {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.contract h3 {
+  font-size: 32px;
+  color: #444B3C;
+  margin: 0 0 24px;
+}
+
+.contract h4 {
+  font-size: 22px;
+  color: #444B3C;
+  margin: 40px 0 12px;
+}
+
+.contract p {
+  font-size: 17px;
+  margin: 0 0 18px;
+  overflow-wrap: break-word;
+}
+
+
 @media (max-width: 768px) {
     header {
         flex-wrap: wrap;
@@ -1047,6 +1112,40 @@ footer {
     .sources li {
       font-size: 16px;
       padding: 10px 0;
+    }
+
+    .contract-content {
+      padding: 56px 20px;
+    }
+
+    .contract-addendum .eyebrow {
+      font-size: 13px;
+      letter-spacing: 2px;
+    }
+
+    .contract-addendum h2 {
+      font-size: 36px;
+      margin-bottom: 24px;
+    }
+
+    .contract-note {
+      margin-bottom: 40px;
+      padding: 16px 18px;
+      font-size: 16px;
+    }
+
+    .contract h3 {
+      font-size: 26px;
+      margin-bottom: 20px;
+    }
+
+    .contract h4 {
+      font-size: 20px;
+      margin: 32px 0 10px;
+    }
+
+    .contract p {
+      font-size: 16px;
     }
 
 }
