@@ -43,6 +43,57 @@ if (footerForm && footerEmail && footerMsg) {
   });
 }
 
+// Contact form (Contact page)
+const contactForm = document.getElementById('contact-form');
+const contactName = document.getElementById('contact-name');
+const contactEmail = document.getElementById('contact-email');
+const contactTopic = document.getElementById('contact-topic');
+const contactMessage = document.getElementById('contact-message');
+const contactMsg = document.getElementById('contact-msg');
+
+if (
+  contactForm &&
+  contactName &&
+  contactEmail &&
+  contactTopic &&
+  contactMessage &&
+  contactMsg
+) {
+  contactForm.addEventListener('submit', (event) => {
+    event.preventDefault();
+
+    if (!contactName.value.trim()) {
+      contactMsg.textContent = 'Please enter your name.';
+      contactName.focus();
+      return;
+    }
+
+    if (!contactEmail.value.trim() || !contactEmail.checkValidity()) {
+      contactMsg.textContent = 'Please enter a valid email address.';
+      contactEmail.focus();
+      return;
+    }
+
+    if (!contactTopic.value) {
+      contactMsg.textContent = 'Please choose a topic.';
+      contactTopic.focus();
+      return;
+    }
+
+    if (contactMessage.value.trim().length < 10) {
+      contactMsg.textContent =
+        'Please write a message of at least 10 characters.';
+      contactMessage.focus();
+      return;
+    }
+
+    contactMsg.textContent =
+      'Thanks — your message passed the demo check. This class form does not send or store messages, so please use the project links if you need a reply.';
+    contactForm.reset();
+  });
+}
+
+
 // Accordion (FAQ page)
 const buttons = document.querySelectorAll('.accordion button');
 buttons.forEach((button) => {

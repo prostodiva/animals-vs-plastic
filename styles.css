@@ -940,6 +940,87 @@ footer {
   outline-offset: 3px;
 }
 
+.contact-form {
+  max-width: 720px;
+  margin: 48px auto 0;
+}
+
+.form-field {
+  margin-bottom: 24px;
+}
+
+.form-field label {
+  display: block;
+  margin-bottom: 8px;
+  color: #444B3C;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.form-field input,
+.form-field select,
+.form-field textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 14px 16px;
+  border: 1px solid rgba(0, 0, 0, 0.25);
+  border-radius: 8px;
+  background-color: #fff;
+  color: #333;
+  font-family: inherit;
+  font-size: 18px;
+}
+
+.form-field textarea {
+  resize: vertical;
+}
+
+.form-field input:focus,
+.form-field select:focus,
+.form-field textarea:focus {
+  outline: 3px solid #444B3C;
+  outline-offset: 2px;
+}
+
+.form-hint {
+  margin: 8px 0 0;
+  color: #545B4C;
+  font-size: 15px;
+}
+
+.contact-submit {
+  padding: 14px 28px;
+  border: 0;
+  border-radius: 999px;
+  background-color: #BA9DA0;
+  color: #fff;
+  font-family: inherit;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.contact-submit:hover {
+  background-color: #A8898D;
+}
+
+.contact-submit:focus-visible {
+  outline: 3px solid #444B3C;
+  outline-offset: 3px;
+}
+
+.contact-msg {
+  min-height: 1.4em;
+  margin: 20px 0 0;
+  color: #444B3C;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.contact-links {
+  margin-top: 40px;
+}
+
 
 
 @media (max-width: 768px) {
@@ -1290,6 +1371,28 @@ footer {
     .donate-link {
       width: 100%;
       box-sizing: border-box;
+    }
+
+    .contact-form {
+      margin-top: 36px;
+    }
+
+    .form-field {
+      margin-bottom: 20px;
+    }
+
+    .form-field input,
+    .form-field select,
+    .form-field textarea {
+      font-size: 17px;
+    }
+
+    .contact-submit {
+      width: 100%;
+    }
+
+    .contact-msg {
+      font-size: 16px;
     }
 
 
